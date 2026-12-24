@@ -2,14 +2,8 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kitab wa Hikmah</title>
-  <script>
-    // Adresse courte : qiraat.fr/inscription → qiraat.fr/medit/inscription.html
-    var p = location.pathname.replace(/\/+$/, '');
-    if (!/^\/medit(\/|$)/i.test(p)) location.replace((location.protocol === 'http:' && location.hostname === 'qiraat.fr' ? 'https://qiraat.fr' : '') + '/medit' + p + (/\.\w+$/.test(p) ? '' : '.html') + location.search + location.hash);
-  </script>
-  <style>body { font: 20px/1.6 Georgia, serif; text-align: center; padding: 18vh 20px; color: #1a1712; } a { color: #2d6a4f; }</style>
+  <title>qiraat.fr — Kitab wa Hikmah</title>
+  <script>location.replace('https://qiraat.fr' + location.pathname.replace(/^\/medit(?=\/|$)/i, '') + location.search + location.hash);</script>
 </head>
-<body><p>Cette page n'existe pas.</p><p><a href="/medit/">Aller à l'accueil</a></p></body>
+<body><p><a href="https://qiraat.fr/">qiraat.fr</a></p></body>
 </html>

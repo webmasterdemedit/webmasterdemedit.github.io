@@ -1,7 +1,3 @@
-# qiraat.fr
+# Ancienne adresse
 
-Relie le nom `qiraat.fr` au site, qui est dans le dépôt `medit` (adresse : `qiraat.fr/medit/`).
-
-- `CNAME` : le nom de domaine. Ne pas le mettre dans le dépôt `medit`.
-- `index.html` : `qiraat.fr` ouvre la première page du site.
-- `404.html` : adresses courtes, `qiraat.fr/inscription` ouvre `qiraat.fr/medit/inscription.html`.
+Renvoie `webmasterdemedit.github.io` vers https://qiraat.fr. Le site et le nom de domaine sont dans le dépôt `medit`.
